@@ -26,4 +26,6 @@ haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit
 ```
 
 ## Compiling
-To compile the game, type `lime test [windows][mac][linux]`. To debug your mod, add `-debug` to the end of the command. The final files go in `export/[debug/release]/[platform]/bin`.
+To compile the game, type `lime test [windows][mac][linux]`. To debug your mod, add `-debug` to the end of the command.
+
+The final files go in `export/[debug/release]/[platform]/bin`.
