@@ -1,0 +1,29 @@
+# Compilation Guide
+
+## Prerequisites
+To compile Lore Engine you'll need the following programs installed on your computer:
+
+[Haxe](https://haxe.org/download/) (Please stop using Haxe 4.1.5.)
+
+[git-scm](https://git-scm.com/downloads)
+
+[VS Community](https://visualstudio.microsoft.com/vs/community/) (Needed for compiling on Windows, specifically `MSVC v142 - VS 2019 C++ x64/x86 build tools` and `Windows SDK (10.0.17763.0)`.)
+
+[Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) (Needed for compiling on Mac. Please note compiling is not tested on Mac, and I'm not responsible if it doesn't work.
+
+## Setting Up Libraries
+To set up Haxe Libraries, run these following commands, in order:
+
+```
+haxelib install lime
+haxelib install openfl
+haxelib install flixel
+haxelib run lime setup
+lime setup flixel
+haxelib git polymod https://github.com/larsiusprime/polymod.git
+haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
+haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit
+```
+
+## Compiling
+To compile the game, type `lime test [windows][mac][linux]`. To debug your mod, add `-debug` to the end of the command. The final files go in `export/[debug/release]/[platform]/bin`.
