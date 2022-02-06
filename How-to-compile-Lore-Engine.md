@@ -14,7 +14,7 @@ To compile Lore Engine you'll need the following programs installed on your comp
 (If you’re running Linux, you’ll also need your distro-specific version of `libluajit-5.1-2` or the game likely won’t even run. I’m not sure about this, but it bugged out for me. If you want to try without installing it, be my guest. Please report if it works.)
 
 ## Setting Up Libraries
-To set up Haxe Libraries, run these following commands, in order:
+To set up Haxe Libraries, open a terminal or command prompt and run these following commands, in order:
 
 ```
 haxelib install lime
@@ -28,6 +28,6 @@ haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit
 ```
 
 ## Compiling
-To compile the game, type `lime test [windows][mac][linux]`. To debug your mod, add `-debug` to the end of the command.
+To compile the game, type `lime test [windows][mac][linux]` into your terminal or command prompt. To debug your mod, add `-debug` to the end of the command.
 
 The final files go in `export/[debug/release]/[platform]/bin`.
