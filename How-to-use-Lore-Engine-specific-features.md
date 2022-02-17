@@ -3,13 +3,11 @@
 ## Touch controls (COMING SOON)
 To use touch controls, compile the game with the flag `-mobile`.
 
-## Custom Noteskins (COMING SOON)
-To use custom noteskins on a per-character basis, open up `charNoteSkins.txt` inside of `assets/data` (or `assets/preload/data` if you're compiling).
+## Custom Per-Side Noteskins (COMING SOON)
+To use custom noteskins per-side on a per-song basis, open the chart editor and change `Left Noteskin` and `Right Noteskin` to your desired note skin. These go either in `assets/preload/images` if you're compiling or `mods/images` if you aren't.
 
-Once in there, type your character name, followed by a colon, and the file name of your note skin.
-
-This note skin goes in `assets/preload/images` if you're compiling the game and `mods/images` if you aren't.
-
-It's important to spell the file name of your noteskin properly or the game may crash.
-
-Example text: `bambi-unfair:NOTE_assets_3D`
+Example: 
+```
+Left Noteskin: NOTE_assets_3D
+Right Noteskin: circleSkin
+```
