@@ -9,7 +9,7 @@ To use custom noteskins per-character, open the character editor and change `Not
 This goes in `assets/shared/images` if you are compiling your mod and `mods/images` if you aren't.
 
 ## Scroll underlay update (for modcharts)
-This Lua function makes it so the scroll underlay moves. This is for modcharts and is disabled by default.
+This Lua function makes it so the scroll underlay moves in conjunction with the left arrow. This is for modcharts and is disabled by default.
 
 To enable it, go into your song's `script.lua` file and put `setUnderlayUpdate(true)` when you would like to enable it.
 
