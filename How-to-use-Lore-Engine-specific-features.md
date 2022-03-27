@@ -1,7 +1,7 @@
 # Here you can figure out how to use some special features included in Lore Engine!
 
-## Touch controls (COMING SOON)
-To use touch controls, compile the game with the flag `-mobile`.
+## Note scale tweening in LUA
+To tween scale for notes, simply use `noteTweenScaleX` and `noteTweenScaleY` in the same way you use `noteTweenX` or `noteTweenY`. See [Tweens and Timers](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API:-Tweens-and-Timers) if you don't know how to use this.
 
 ## Custom per-character noteskins
 To use custom noteskins per-character, open the character editor and change `Noteskin name` to the filename of the noteskin you would like to use.
