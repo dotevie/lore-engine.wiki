@@ -32,3 +32,5 @@ haxelib install interpret
 To compile the game, type `lime test [windows][mac][linux]` into your terminal or command prompt. To debug your mod, add `-debug` to the end of the command.
 
 The final files go in `export/[debug/release]/[platform]/bin`.
+
+### Happy mod making!
