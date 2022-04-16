@@ -1,7 +1,7 @@
 # Compilation Guide
 
 ## Prerequisites
-To compile Lore Engine you'll need the following programs installed on your computer:
+To compile Lore Engine you'll need the following programs installed **and set up** on your computer:
 
 [Haxe](https://haxe.org/download/) (Please stop using Haxe 4.1.5.)
 
