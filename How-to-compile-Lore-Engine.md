@@ -26,7 +26,7 @@ haxelib git polymod https://github.com/larsiusprime/polymod.git
 haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
 haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit
 haxelib install haxeui-core
-haxelib install haxeui-flixel
+haxelib install haxeui-openfl
 ```
 
 ## Compiling
