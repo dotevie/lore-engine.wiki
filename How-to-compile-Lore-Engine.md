@@ -22,7 +22,7 @@ haxelib install openfl
 haxelib install flixel
 haxelib run lime setup
 lime setup flixel
-haxelib git polymod https://github.com/larsiusprime/polymod.git
+haxelib git hscript-lore https://github.com/sayofthelor/hscript-lore
 haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
 haxelib git linc_luajit https://github.com/nebulazorua/linc_luajit
 haxelib git flixel-shadertoy-shader-lr https://github.com/sayofthelor/flixel-shadertoy-shader-lr
