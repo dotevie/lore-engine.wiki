@@ -14,21 +14,11 @@ To compile Lore Engine you'll need the following programs installed **and set up
 (If you’re running Linux, you'll need some kind of c++ compiler, such as `g++` or `clang`. You’ll also need your distro-specific version of `libluajit-5.1-2` or the game likely won’t even run. I’m not sure about this, but it bugged out for me. If you want to try without installing it, be my guest. Please report if it works.)
 
 ## Setting Up Libraries
-To set up Haxe Libraries, open a terminal or command prompt and run these following commands, in order:
+To set up Haxe Libraries, open a terminal or command prompt in the lore-engine directory and run these following commands, in order:
 
 ```
-haxelib install lime
-haxelib install openfl
-haxelib install flixel
-haxelib run lime setup
-lime setup flixel
-haxelib git hscript-lore https://github.com/sayofthelor/hscript-lore
-haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
-haxelib git linc_luajit https://github.com/nebulazorua/linc_luajit
-haxelib git flixel-shadertoy-shader-lr https://github.com/sayofthelor/flixel-shadertoy-shader-lr
-haxelib install hxCodec
-haxelib install haxeui-core
-haxelib install haxeui-openfl
+haxelib install hmm
+haxelib run hmm install
 ```
 
 ## Compiling
