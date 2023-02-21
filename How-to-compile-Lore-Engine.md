@@ -29,7 +29,7 @@ To compile the game, type `lime test [windows][mac][linux]` into your terminal o
 
 To debug your mod, add `-debug` to the end of the command.
 
-To build and compile the crash handler (recommended at least once), add `-Dbuildcrash` to the end of the command.
+To build and copy the crash handler (recommended at least once), add `-Dbuildcrash` to the end of the command.
 
 The final files go in `export/[debug/release]/[platform]/bin`.
 
