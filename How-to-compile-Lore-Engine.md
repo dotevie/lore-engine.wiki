@@ -13,7 +13,7 @@ To compile Lore Engine you'll need the following programs installed **and set up
 
 Distro equivalent to `base-devel` package (Required to compile for Linux if you don't have C++ build tools installed already)
 
-(If you’re running Linux, you'll need some kind of c++ compiler, such as `g++` or `clang`. You’ll also need your distro-specific version of `libluajit-5.1-2` or the game won’t run.
+Distro equivalent to `libluajit-5.1-2` package (required to *run* on Linux)
 
 ## Setting Up Libraries
 To set up Haxe Libraries, open a terminal or command prompt in the lore-engine directory and run these following commands, in order:
