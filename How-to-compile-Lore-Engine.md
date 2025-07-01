@@ -1,22 +1,14 @@
 # Compilation Guide
 
 ## Prerequisites
-To compile Lore Engine you'll need the following programs installed **and set up** on your computer:
-
-[Haxe ^4.3.0](https://haxe.org/download/)
-
-[git-scm](https://git-scm.com/downloads)
-
-[Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) (Required to compile for Windows, also install MSVC v142/v143 build tools and a Windows 10/11 SDK)
-
-[Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) (Required to compile for Mac/iOS)
-
-Distro equivalent to `base-devel` package (Required to compile for Linux if you don't have C++ build tools installed already)
-
-Distro equivalent to `libluajit-5.1-2` package (required to *run* on Linux)
+- Install [Haxe](https://haxe.org) >= 4.3.0
+- If on Windows, Install Visual Studio (`winget install --id Microsoft.VisualStudio.2022.Community`), MSVC build tools v142, and a Windows SDK
+- If on Mac, install Xcode command line tools (`xcode-select --install`)
+- If on Linux, install a C++ development environment (e.g. `base-devel`, `build-essential`)
+- Run `haxelib setup {dir}`, with {dir} being a directory to store libraries
 
 ## Setting Up Libraries
-To set up Haxe Libraries, open a terminal or command prompt in the lore-engine directory and run these following commands, in order:
+To set up Haxe Libraries, open a terminal or command prompt in the lore-engine-legacy directory and run these following commands, in order:
 
 ```
 haxelib install hmm
