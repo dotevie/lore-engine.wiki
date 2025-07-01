@@ -21,7 +21,7 @@ haxelib run lime setup flixel
 ## Compiling
 To compile the game, type `lime test [platform]` (e.g. windows, mac, linux) into your terminal or command prompt. 
 
-To more easily debug your mod, add `-debug` to the end of the command.
+If you need HaxeFlixel's debugging tools, add `-debug` to the end of the command.
 
 Lore Engine previously included a separate crash handler, compiled with the `-Dbuildcrash` flag. A crash handler is now included in the main executable, and this is no longer necessary.
 
