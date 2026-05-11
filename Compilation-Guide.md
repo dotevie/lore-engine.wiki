@@ -11,7 +11,7 @@
 To set up Haxe Libraries, open a terminal or command prompt in the lore-engine-legacy directory and run these following commands, in order:
 
 ```
-haxelib install hmm
+haxelib --global install hmm
 haxelib run hmm install
 haxelib run lime setup
 haxelib run lime setup [windows/mac/linux]
