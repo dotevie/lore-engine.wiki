@@ -1,5 +1,8 @@
 # Compilation Guide
 
+> [!NOTE]
+> If you're checking out a specific commit to build, commits with titles prefixed `I: ` are incremental commits. They may be file-picked out of larger changes, and they aren't guaranteed to compile. Starting on 2026/06/10, commits with titles prefixed `L: ` are landmark commits and are in a state to build correctly.
+
 ## Prerequisites
 - Install `git`
 - Install [Haxe](https://haxe.org) >= 4.3.0
