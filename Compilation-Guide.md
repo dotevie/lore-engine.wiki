@@ -8,18 +8,21 @@
 - Install [Haxe](https://haxe.org) >= 4.3.0
 - If on Windows, Install Visual Studio (`winget install --id Microsoft.VisualStudio.2022.Community`), MSVC build tools v142, and a Windows SDK
 - If on Mac, install Xcode command line tools (`xcode-select --install`)
-- If on Linux, install a C++ development environment (e.g. `base-devel`, `build-essential`)
+- If on Linux, install a C++ development environment
+- - For Debian/Ubuntu: `sudo apt install build-essential`
+- - For Fedora: `sudo dnf install make automake gcc gcc-c++`
+- - For Arch: `sudo pacman -S base-devel`
 - In a terminal, go to a folder where you'd like to store your projects and run `git clone https://github.com/dotevie/lore-engine-legacy.git`
 - Run `haxelib setup {dir}`, with {dir} being a directory to store global libraries, such as `%appdata$\haxelib` on Windows and `~/haxelib` on macOS or Linux
 
 > [!NOTE]
-> The local libraries required for Lore Engine to work will be stored in local directory `[CLONE_DIR]/.haxelib`, but you need to set up a global directory in order to install HMM.
+> The local libraries required for Lore Engine to work will be stored in local directory `.haxelib` in the root of where you cloned the repository, but you need to set up a global directory in order to install HMM.
 
 
 ## Setting Up Libraries
 To set up Haxe Libraries, open a terminal or command prompt in the lore-engine-legacy directory and run these following commands, in order:
 
-```
+```sh
 haxelib --global install hmm
 haxelib run hmm install
 haxelib run lime setup
